@@ -55,5 +55,4 @@ The hardware side never left. I still tinker with electronics and explore chip d
 <a href="https://prakhar.space"><img src="https://img.shields.io/badge/prakhar.space-A3E920?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/></a>
 <a href="https://www.linkedin.com/in/pro-khar/"><img src="https://img.shields.io/badge/LinkedIn-A3E920?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/></a>
 <a href="mailto:prakharvermamanu.veed@gmail.com"><img src="https://img.shields.io/badge/Email-A3E920?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
-<a href="https://drive.google.com/file/d/1R_Bv-jHbsIWwBD3YkWBCisLTFOJJoh6P/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-24B5CF?style=for-the-badge&logo=readdotcv&logoColor=black" alt="Resume"/></a>
 </p>
